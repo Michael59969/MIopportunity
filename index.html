@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIopportunity | Invest With Confidence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">MI<span>OPPORTUNITY</span></div>
+  <div class="nav-links">
+    <a href="#opportunities">Browse Deals</a>
+    <a href="#how">How It Works</a>
+    <a href="#calculator">Returns Calculator</a>
+    <a href="#contact">Contact</a>
+    <button class="btn-cta" onclick="openModal()">Sign In / Join</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Verified Investment Marketplace</div>
+    <h1>Grow Your Capital with <em>Intelligent</em> Ventures</h1>
+    <p>Discover curated, verified business opportunities across Africa and beyond. Connect directly with founders, evaluate returns, and invest with full transparency.</p>
+    <div class="hero-btns">
+      <a href="#opportunities" class="btn-primary">Browse Opportunities</a>
+      <button class="btn-outline" onclick="openModal()">Create Free Account</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="num" data-target="2400">0</div>
+        <div class="lbl">Active Investors</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num" data-target="380" data-prefix="₦" data-suffix="M+">₦0M+</div>
+        <div class="lbl">Total Invested</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num" data-target="147">0</div>
+        <div class="lbl">Live Deals</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900&q=80" alt="Financial markets" />
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    SEC-Registered Platform
+  </div>
+  <div class="trust-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+    256-bit SSL Encryption
+  </div>
+  <div class="trust-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    Escrow-Protected Transactions
+  </div>
+  <div class="trust-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+    24/7 Investor Support
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="features-bg" id="features">
+  <div class="features-header">
+    <div class="section-eyebrow">Why Choose Us</div>
+    <h2 class="section-title">Built for the Modern Investor</h2>
+    <p class="section-sub">From first-time investors to seasoned portfolio managers, our platform adapts to your ambitions.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="var(--gold)"/></svg>
+      </div>
+      <h3>Verified Listings Only</h3>
+      <p>Every opportunity passes a rigorous 3-step due diligence process — financial audit, legal review, and founder background checks — before it goes live.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 4h13M3 8h9m-9 4h9m5-4v12m0 0l-4-4m4 4l4-4" stroke="var(--gold)"/></svg>
+      </div>
+      <h3>Smart Deal Filtering</h3>
+      <p>Filter by sector, minimum investment, location, expected ROI, and holding period. Find your ideal opportunity in seconds, not weeks.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" stroke="var(--gold)"/></svg>
+      </div>
+      <h3>Direct Founder Contact</h3>
+      <p>Bypass intermediaries. Chat directly with business owners, request financials, schedule calls, and negotiate terms — all within the platform.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="var(--gold)" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Real-Time Portfolio Dashboard</h3>
+      <p>Track all your investments in one place. Live ROI calculations, dividend alerts, exit notifications, and monthly performance reports.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="var(--gold)"/></svg>
+      </div>
+      <h3>Flexible Investment Sizes</h3>
+      <p>Start with as little as ₦100,000. No minimum lock-in periods for select deals. Invest at your own pace and scale as you grow confident.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke="var(--gold)"/></svg>
+      </div>
+      <h3>Sector Diversification Tools</h3>
+      <p>Our AI-powered diversification engine recommends how to spread your capital across sectors to balance risk and maximize returns.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="opportunities" id="opportunities">
+  <div class="opp-header">
+    <div>
+      <div class="section-eyebrow">Live Deals</div>
+      <h2 class="section-title">Open Investment Opportunities</h2>
+    </div>
+    <button class="btn-primary" style="font-size:14px; padding:12px 24px;" onclick="showToast('Loading all opportunities...')">View All 147 Deals →</button>
+  </div>
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterOpps(this,'all')">All Sectors</button>
+    <button class="filter-btn" onclick="filterOpps(this,'tech')">Technology</button>
+    <button class="filter-btn" onclick="filterOpps(this,'agro')">Agriculture</button>
+    <button class="filter-btn" onclick="filterOpps(this,'real-estate')">Real Estate</button>
+    <button class="filter-btn" onclick="filterOpps(this,'energy')">Energy</button>
+    <button class="filter-btn" onclick="filterOpps(this,'retail')">Retail</button>
+  </div>
+  <div class="opp-grid" id="oppGrid">
+    <!-- Cards injected by JS -->
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-eyebrow">The Process</div>
+  <h2 class="section-title">Four Steps to Your First Investment</h2>
+  <p class="section-sub">From sign-up to returns, the entire journey takes less than 48 hours for approved investors.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Create Your Profile</h4>
+      <p>Register in under 3 minutes. Complete KYC verification securely using your NIN, BVN, or passport.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Browse & Evaluate</h4>
+      <p>Explore verified listings. Access full financial documentation, pitch decks, and founder Q&A for every deal.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Fund via Escrow</h4>
+      <p>Transfer funds into a secure escrow account. Your money only moves when all investment terms are confirmed.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Track & Earn</h4>
+      <p>Monitor performance in real time. Receive dividends or returns directly to your registered bank account.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="calculator" id="calculator">
+  <div class="section-eyebrow">Returns Calculator</div>
+  <h2 class="section-title">Project Your Investment Returns</h2>
+  <p class="section-sub" style="color:rgba(255,255,255,0.55);">Get an indicative projection. Actual returns vary by deal terms and market conditions.</p>
+  <div class="calc-grid">
+    <div class="calc-form">
+      <div class="calc-field">
+        <label>Initial Investment (₦)</label>
+        <input type="number" id="c-amount" value="500000" min="100000" step="50000" oninput="calcReturns()">
+      </div>
+      <div class="calc-field">
+        <label>Expected Annual ROI (%)</label>
+        <input type="number" id="c-roi" value="22" min="1" max="100" oninput="calcReturns()">
+      </div>
+      <div class="calc-field">
+        <label>Investment Duration</label>
+        <select id="c-period" onchange="calcReturns()">
+          <option value="0.5">6 Months</option>
+          <option value="1" selected>1 Year</option>
+          <option value="2">2 Years</option>
+          <option value="3">3 Years</option>
+          <option value="5">5 Years</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label>Compounding</label>
+        <select id="c-compound" onchange="calcReturns()">
+          <option value="1">Annually</option>
+          <option value="4">Quarterly</option>
+          <option value="12">Monthly</option>
+        </select>
+      </div>
+      <button class="btn-primary" onclick="openModal()" style="margin-top:8px;">Start Investing Now →</button>
+    </div>
+    <div class="calc-result">
+      <div class="calc-result-label">Projected Total Value</div>
+      <div class="calc-result-value" id="cr-total">₦610,000</div>
+      <div class="calc-result-sub" id="cr-period">After 1 year</div>
+      <div class="calc-breakdown">
+        <div class="calc-row"><span>Principal</span><span class="val" id="cr-principal">₦500,000</span></div>
+        <div class="calc-row"><span>Profit</span><span class="val" id="cr-profit" style="color:var(--gold)">₦110,000</span></div>
+        <div class="calc-row"><span>Effective ROI</span><span class="val" id="cr-roi">22.00%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-eyebrow">Investor Stories</div>
+  <h2 class="section-title">Trusted by Thousands</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"I invested ₦2M in a logistics startup listed on MIopportunity. Within 14 months, I received 28% returns. The due diligence they do is genuinely thorough."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Emeka O.">
+        <div>
+          <div class="testi-name">Emeka Okafor</div>
+          <div class="testi-role">Portfolio Investor, Lagos</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"As a first-time investor, the step-by-step guidance was invaluable. I started with ₦150,000 in an agro-processing deal and the experience was seamless."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Amina K.">
+        <div>
+          <div class="testi-name">Amina Kwari</div>
+          <div class="testi-role">Teacher & Investor, Abuja</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★☆</div>
+      <p>"The real-time portfolio dashboard alone is worth signing up for. I can see every naira at work. Three deals in two years, all profitable so far."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Tunde A.">
+        <div>
+          <div class="testi-name">Tunde Adeyemi</div>
+          <div class="testi-role">Engineer & Angel Investor, PH</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="nav-logo">MI<span style="color:rgba(255,255,255,0.6)">OPPORTUNITY</span></span>
+      <p>Nigeria's most trusted investment marketplace. Connecting capital with opportunity since 2021.</p>
+    </div>
+    <div>
+      <h5>Invest</h5>
+      <ul>
+        <li><a href="#">Browse Deals</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Returns Calculator</a></li>
+        <li><a href="#">Investor FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Risk Disclosure</a></li>
+        <li><a href="#">Compliance</a></li>
+        <li><a href="admin.html">Admin Login</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 MIopportunity Ltd. All rights reserved. SEC Reg. No. ABC/XXXX/2021</span>
+    <span>Investments carry risk. Past returns do not guarantee future results.</span>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h2>Welcome Back</h2>
+    <p>Join 2,400+ investors growing their wealth on MIopportunity.</p>
+    <div class="modal-tabs">
+      <div class="modal-tab active" onclick="switchTab('signin')">Sign In</div>
+      <div class="modal-tab" onclick="switchTab('register')">Create Account</div>
+    </div>
+    <div id="tab-signin">
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="you@example.com"></div>
+      <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"></div>
+      <button class="form-submit" onclick="fakeLogin()">Sign In →</button>
+    </div>
+    <div id="tab-register" style="display:none">
+      <div class="form-group"><label>Full Name</label><input type="text" placeholder="John Doe"></div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="you@example.com"></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+234 800 0000 000"></div>
+      <div class="form-group"><label>Password</label><input type="password" placeholder="Create a strong password"></div>
+      <button class="form-submit" onclick="fakeRegister()">Create Account →</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

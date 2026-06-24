@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Console | MIOportunity</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar(false)"></div>
+
+<div class="app-shell">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand" style="display:flex; align-items:center; justify-content:space-between;">
+      <div>
+        <a href="index.html" class="nav-logo">MIO<span>PPORTUNITY</span></a>
+        <div class="role-pill">Admin</div>
+      </div>
+      <button class="sidebar-close-btn" onclick="toggleSidebar(false)">×</button>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Menu</div>
+      <a class="sidebar-link active" data-tab="overview" onclick="switchView(this,'overview')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Overview
+      </a>
+      <a class="sidebar-link" data-tab="listings" onclick="switchView(this,'listings')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>
+        Listings
+      </a>
+      <a class="sidebar-link" data-tab="approvals" onclick="switchView(this,'approvals')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        Pending Approvals <span class="badge" id="approvalsBadge">3</span>
+      </a>
+      <a class="sidebar-link" data-tab="investors" onclick="switchView(this,'investors')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        Investors
+      </a>
+      <a class="sidebar-link" data-tab="transactions" onclick="switchView(this,'transactions')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+        Transactions
+      </a>
+      <div class="nav-section-label">Platform</div>
+      <a class="sidebar-link" data-tab="settings" onclick="switchView(this,'settings')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09c0 .67.39 1.27 1 1.51.61.25 1.32.12 1.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06c-.45.5-.58 1.21-.33 1.82.24.61.84 1 1.51 1H21a2 2 0 010 4h-.09c-.67 0-1.27.39-1.51 1z"/></svg>
+        Platform Settings
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Admin">
+        <div>
+          <div class="sidebar-user-name">Tunde Adeyemi</div>
+          <div class="sidebar-user-email">admin@mioportunity.com</div>
+        </div>
+      </div>
+      <a href="index.html" class="sidebar-logout">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+        Sign Out
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="topbar">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button class="hamburger icon-btn" onclick="toggleSidebar(true)">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="pageTitle">Admin Console</h1>
+          <p id="pageSub">Platform overview and management.</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="icon-btn" onclick="showToast('🔔 3 pending deal approvals need review')">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+          <span class="dot"></span>
+        </div>
+        <img class="topbar-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Admin">
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- OVERVIEW -->
+      <div class="view" id="view-overview">
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="var(--gold)"/><circle cx="9" cy="7" r="4" stroke="var(--gold)"/></svg></div>
+              <span class="stat-delta up">+86 this month</span>
+            </div>
+            <div class="stat-value" data-target="2438">0</div>
+            <div class="stat-label">Total Investors</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="var(--gold)"/></svg></div>
+              <span class="stat-delta up">+18.2%</span>
+            </div>
+            <div class="stat-value" data-target="382500000" data-prefix="₦">₦0</div>
+            <div class="stat-label">Total Capital Raised</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z" stroke="var(--gold)"/></svg></div>
+              <span class="stat-delta up">+5 live</span>
+            </div>
+            <div class="stat-value" data-target="147">0</div>
+            <div class="stat-label">Active Deals</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10" stroke="var(--gold)"/><path d="M12 6v6l4 2" stroke="var(--gold)"/></svg></div>
+              <span class="panel-link" onclick="switchView(document.querySelector('[data-tab=approvals]'),'approvals')">Review now</span>
+            </div>
+            <div class="stat-value" data-target="3">0</div>
+            <div class="stat-label">Pending Approvals</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header">
+              <div><h3>Capital Raised — Last 6 Months</h3><p>Total funds committed across all deals</p></div>
+            </div>
+            <div class="panel-body"><div class="bar-chart" id="growthChart"></div></div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div><h3>Platform Activity</h3></div></div>
+            <div class="panel-body"><div class="activity-list" id="adminActivityList"></div></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div><h3>Top Performing Listings</h3><p>Ranked by funds raised this month</p></div>
+            <span class="panel-link" onclick="switchView(document.querySelector('[data-tab=listings]'),'listings')">Manage listings →</span>
+          </div>
+          <div class="panel-body flush">
+            <div class="table-wrap"><table class="data-table" id="topListingsTable"></table></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LISTINGS -->
+      <div class="view" id="view-listings" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <div><h3>Manage Listings</h3><p id="listingsCount">— deals on the platform</p></div>
+            <div style="display:flex; gap:12px; align-items:center;">
+              <div class="search-input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                <input type="text" placeholder="Search listings..." oninput="filterListings(this.value)">
+              </div>
+              <button class="btn-sm" onclick="openDealModal()">+ Add New Deal</button>
+            </div>
+          </div>
+          <div class="panel-body flush">
+            <div class="table-wrap"><table class="data-table" id="listingsTable"></table></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- APPROVALS -->
+      <div class="view" id="view-approvals" style="display:none;">
+        <div class="panel">
+          <div class="panel-header"><div><h3>Pending Approvals</h3><p>New listings submitted by founders, awaiting review</p></div></div>
+          <div class="panel-body flush">
+            <div class="table-wrap"><table class="data-table" id="approvalsTable"></table></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INVESTORS -->
+      <div class="view" id="view-investors" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <div><h3>Investors</h3><p id="investorsCount">— registered investors</p></div>
+            <div class="search-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              <input type="text" placeholder="Search investors..." oninput="filterInvestors(this.value)">
+            </div>
+          </div>
+          <div class="panel-body flush">
+            <div class="table-wrap"><table class="data-table" id="investorsTable"></table></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANSACTIONS -->
+      <div class="view" id="view-transactions" style="display:none;">
+        <div class="panel">
+          <div class="panel-header"><div><h3>Platform Transactions</h3><p>All deposits, withdrawals and investments</p></div></div>
+          <div class="panel-body flush">
+            <div class="table-wrap"><table class="data-table" id="adminTransactionsTable"></table></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SETTINGS -->
+      <div class="view" id="view-settings" style="display:none;">
+        <div class="panel">
+          <div class="panel-header"><div><h3>Platform Settings</h3><p>General configuration</p></div></div>
+          <div class="panel-body">
+            <div class="form-row-2">
+              <div class="form-group"><label>Platform Name</label><input type="text" value="MIOportunity"></div>
+              <div class="form-group"><label>Support Email</label><input type="email" value="support@mioportunity.com"></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label>Minimum Investment (₦)</label><input type="number" value="100000"></div>
+              <div class="form-group"><label>Platform Fee (%)</label><input type="number" value="2.5" step="0.1"></div>
+            </div>
+            <button class="form-submit" style="width:auto; padding:12px 28px;" onclick="showToast('✓ Settings saved successfully')">Save Settings</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- ADD / EDIT DEAL MODAL -->
+<div class="modal-overlay" id="dealModal">
+  <div class="modal modal-lg">
+    <button class="modal-close" onclick="closeDealModal()">×</button>
+    <h2 id="dealModalTitle">Add New Deal</h2>
+    <p>This listing will enter the review queue before going live.</p>
+    <div class="form-group"><label>Deal Title</label><input type="text" id="d-title" placeholder="e.g. Solar Mini-Grid Deployment"></div>
+    <div class="form-row-2">
+      <div class="form-group">
+        <label>Sector</label>
+        <select id="d-sector">
+          <option value="tech">Technology</option>
+          <option value="agro">Agriculture</option>
+          <option value="real-estate">Real Estate</option>
+          <option value="energy">Energy</option>
+          <option value="retail">Retail</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Expected ROI (%)</label><input type="number" id="d-roi" placeholder="e.g. 22"></div>
+    </div>
+    <div class="form-row-2">
+      <div class="form-group"><label>Minimum Investment (₦)</label><input type="number" id="d-min" placeholder="e.g. 250000"></div>
+      <div class="form-group"><label>Funding Target (₦)</label><input type="number" id="d-target" placeholder="e.g. 5000000"></div>
+    </div>
+    <div class="form-group"><label>Description</label><textarea id="d-desc" placeholder="Brief summary of the opportunity..."></textarea></div>
+    <button class="form-submit" onclick="saveDeal()">Submit for Review →</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
